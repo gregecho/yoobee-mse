@@ -14,6 +14,7 @@ testingHours = estimatedHours * 0.25
 totalEstimatedHours = estimatedHours + testingHours
 totalEstimatedCost = totalEstimatedHours * hourlyRate
  
+# Output the formatted report
 print(f"""Bug Report for Project: {projectName}, Bug ID: {bugID}, 
       Description: {bugDescription}, Severity: {severity}, 
       Estimated Hours: {estimatedHours:.2f}, Hourly Rate: {hourlyRate:.2f},
