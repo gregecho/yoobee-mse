@@ -43,3 +43,10 @@ print(combined_list)
 L.insert(1,2) #1,2,2,2,3,4,5
 L.remove(2)#1,2,2,3,4,5
 L.pop(2) #1,2,2,3,4,5
+
+bird_counts = {'kea':42, 'weka': 14, 'kiwi':56}
+print(bird_counts.get('kea'))
+
+print(bird_counts.get('kereru', 99))
+print(bird_counts.keys())
+print(bird_counts.items())
